@@ -10,7 +10,7 @@ layout: post
 
 ![奇怪的看书姿势](https://ohsaisai.oss-cn-shanghai.aliyuncs.com/2026/12/20261209-bf9a9c.jpg)
 
-再翻翻以前的照片，各种姿势都有。
+其他时候也是各种姿势都有。
 
 靠着枕头半躺，两只脚翘到墙边：
 
